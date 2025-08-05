@@ -5,13 +5,17 @@ export const articles = [
     text: null,
     image: 'https://edvo.fr/wp-content/uploads/2025/02/EDVO.png',
     publishedDate: '21, février, 2025',
+    contentLink: 'https://youtu.be/g7Pt-RkL59c?feature=shared',
   },
   {
     id: 2,
     title: 'Rebelle santé présente EDVO',
     text: 'https://www.rebelle-sante.com/sortir-definitivement-des-addictions',
-    image: null,
+    image:
+      'https://edvo.fr/wp-content/uploads/2024/09/Screenshot-2024-09-13-at-15-46-27-Sortir-definitivement-des-addictions-Rebelle-Sante.png',
     publishedDate: '13, septembre, 2024',
+    contentLink:
+      'https://www.rebelle-sante.com/sortir-definitivement-des-addictions',
   },
   {
     id: 3,
@@ -19,6 +23,8 @@ export const articles = [
     text: 'Téléchargez l’article',
     image: 'https://edvo.fr/wp-content/uploads/2021/06/psychotropes_revue.png',
     publishedDate: '27, avril, 2021',
+    contentLink:
+      'https://edvo.fr/wp-content/uploads/2022/05/Article-dans-Psychotropes.pdf',
   },
 
   {
@@ -28,6 +34,7 @@ export const articles = [
     image:
       'https://edvo.fr/wp-content/uploads/2024/09/Screenshot-2024-09-13-at-12-03-23-La-Lettre-du-CNPERT-n°92.png',
     publishedDate: '13, septembre, 2024',
+    contentLink: 'https://edvo.fr/wp-content/uploads/2024/09/edito-CNPERT.jpg',
   },
   {
     id: 5,
@@ -35,13 +42,36 @@ export const articles = [
     text: 'Collecte de la Banque Alimentaire. Avec une super équipe de résidents, cette année une collecte historique de 17.5 Tonnes. Bravoooooooooo',
     image: 'https://edvo.fr/wp-content/uploads/2019/01/Edvo-bapif-2018-5.jpg',
     publishedDate: '12, décembre, 2018',
+    contentText:
+      'Collecte de la Banque Alimentaire. Avec une super équipe de résidents, cette année une collecte historique de 17.5 Tonnes. Bravoooooooooo !!!!!!! 😄',
+    contentImages: [
+      {
+        img: 'https://edvo.fr/wp-content/uploads/2019/01/Edvo-bapif-2018-1-768x432.jpg',
+        caption: '',
+      },
+      {
+        img: 'https://edvo.fr/wp-content/uploads/2019/01/Edvo-bapif-2018-2-768x432.jpg',
+        caption: '',
+      },
+      {
+        img: 'https://edvo.fr/wp-content/uploads/2019/01/Edvo-bapif-2018-4-768x432.jpg',
+        caption: '',
+      },
+      {
+        img: 'https://edvo.fr/wp-content/uploads/2019/01/Edvo-bapif-2018-5-768x432.jpg',
+        caption: '',
+      },
+    ],
   },
   {
     id: 6,
     title: 'Collecte Alimentaire printemps 2024',
     text: 'Bravo à l’ensemble des résidents et bénévoles qui ont pu récolter presque 3 tonnes au profit des plus démunis !!!',
-    image: null,
+    image: '',
     publishedDate: '',
+    contentText:
+      'Bravo à l’ensemble des résidents et bénévoles qui ont pu récolter presque 3 tonnes au profit des plus démunis !!!',
+    contentImage: 'https://edvo.fr/wp-content/uploads/2024/04/bapif-1.jpg',
   },
   {
     id: 7,
@@ -50,6 +80,9 @@ export const articles = [
     image:
       'https://edvo.fr/wp-content/uploads/2024/04/Screenshot-2024-04-29-at-09-40-12-Joana-Balavoine-Mon-nom-nest-pas-une-excuse-Speech-Konbini.png',
     publishedDate: '29, avril, 2024',
+    contentText:
+      'Joana Balavoine témoigne de son parcours et de l’espoir trouvé dans des centres comme EDVO…',
+    contentVideo: '2w7IyIu1uMk',
   },
   {
     id: 8,
@@ -57,6 +90,7 @@ export const articles = [
     text: null,
     image: 'https://edvo.fr/wp-content/uploads/2024/03/HS1.png',
     publishedDate: '26, mars, 2024',
+    contentVideo: 'ATfHKEMMeD8',
   },
 
   {
@@ -66,6 +100,7 @@ export const articles = [
     image:
       'https://edvo.fr/wp-content/uploads/2023/01/220px-Conseil_economique_social_et_environnemental_-_logo-1.png',
     publishedDate: '22, janvier, 2023',
+    contentVideo: 'bnzniTC5HxE',
   },
   {
     id: 10,
@@ -105,9 +140,13 @@ export const articles = [
   {
     id: 15,
     title: 'Jeunesse en fumée',
-    text: 'Article de Télérama, avec le témoignage d’un ancien résident de l’EDVO (télécharger)',
+    text: 'Article de Télérama, avec le témoignage d’un ancien résident de l’EDVO',
     image: 'https://edvo.fr/wp-content/uploads/2021/06/telerama_preview.png',
     publishedDate: '27, avril, 2021',
+    contentText:
+      'Article de Télérama, avec le témoignage d’un ancien résident de l’EDVO',
+    contentLink:
+      'https://www.telerama.fr/ecrans/des-joints-de-plus-en-plus-puissants-jeunesse-en-fumee-sonne-lalerte-sur-france-2-6847733.php',
   },
 
   {
@@ -117,5 +156,27 @@ export const articles = [
     image:
       'https://edvo.fr/wp-content/uploads/2020/04/90780053_845880759212774_4474051721252831232_o.jpg',
     publishedDate: '14, avril, 2020',
+    contentImages: [
+      {
+        img: 'https://edvo.fr/wp-content/uploads/2020/04/90780053_845880759212774_4474051721252831232_o.jpg',
+        caption: 'La réunion du matin',
+      },
+      {
+        img: 'https://edvo.fr/wp-content/uploads/2020/04/90787903_10221550640185705_7700134990243168256_o.jpg',
+        caption: 'La réunion du matin',
+      },
+      {
+        img: 'https://edvo.fr/wp-content/uploads/2020/04/93035699_10221743191999380_2235089221217943552_o.jpg',
+        caption: 'En cuisine !!!',
+      },
+      {
+        img: 'https://edvo.fr/wp-content/uploads/2020/04/93217894_10221755862796142_6668976207909879808_n.jpg',
+        caption: 'Ça bosse !!!',
+      },
+      {
+        img: 'https://edvo.fr/wp-content/uploads/2020/04/93374801_10221763716312475_4227275476088913920_o.jpg',
+        caption: 'Du travail, mais bien entendu un peu de détente aussi.',
+      },
+    ],
   },
 ];

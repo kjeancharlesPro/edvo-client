@@ -151,6 +151,9 @@ export const routes: Routes = [
     title: 'Actualités - Association Nation EDVO',
     component: OurNewsComponent,
   },
-  { path: 'actualites/:id', component: OurNewsDetailComponent },
+  {
+    path: 'actualites/:id',
+    component: OurNewsDetailComponent,
+  },
   { path: '**', component: HomeComponent },
 ];
